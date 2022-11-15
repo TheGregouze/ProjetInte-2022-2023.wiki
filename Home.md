@@ -5,7 +5,7 @@
 <h1 align="center">Projet Integration : Entendance </h1>
 
 <p align="center">
-  Groupe 1 : DELANNOIT Grégoire, MONTALTO Logan, WAETERMANS Arnaud,  BASNET Devashish, DONEUX Alexandre et BOTTY Sébastien.
+  Groupe 1 : DELANNOIT Grégoire et WAETERMANS Arnaud
 </p>
 <p align="center">
   Professeur : Julien CASTIAUX, Laurent SCHALKWIJK, Louis VAN DORMAEL, Marie-Noël VROMAN.
