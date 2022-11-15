@@ -1,0 +1,1 @@
+La vidéo n'a pas encore été créée car pour la réaliser, il faut que l'application et le bracelet soit fonctionnels. Elle devrait être disponible peut après la finalisation de ces derniers.
